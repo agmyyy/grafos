@@ -8,6 +8,8 @@ projeto, monta um digrafo, detecta ciclos (DFS), decompõe em componentes fortem
 conexas (Kosaraju–Sharir), constrói a condensação com ordenação topológica e simula a
 remoção de dependências. Os algoritmos de grafos são implementados pela equipe.
 
+O projeto pode ser acessado via github em <https://github.com/agmyyy/grafos>
+
 ---
 
 ## 1. Requisitos e instalação
